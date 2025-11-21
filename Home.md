@@ -9,3 +9,5 @@ The system's flexibility is one of its standout features. Administrators can con
 This functionality plays a pivotal role in compliance training by simplifying processes and reducing administrative burdens. It facilitates adherence to industry standards and regulatory requirements, keeping businesses aligned with their legal obligations. As a result, corporate training becomes more efficient, impactful, and scalable, empowering organizations to maintain high levels of competency and credibility.
 
 In essence, Certifications plugins not only enhance the certification process but also strengthens workforce compliance, enabling organizations to navigate complex regulatory landscapes with confidence and ease.
+
+_AI-assisted writing tools were used in the preparation of this documentation._
